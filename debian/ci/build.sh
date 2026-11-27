@@ -5,7 +5,7 @@ set -e
 : "${SRC_DIR:?SRC_DIR is not set}"
 : "${OUT_DIR:?OUT_DIR is not set}"
 INDI_VERSION="${INDI_VERSION:-v2.2.5}"
-PKGS="indi-libcamera"   # test only: build just these packages
+#PKGS="indi-libcamera"   # test only: build just these packages
 RPI_FILES="$PIGEN_DIR/stage0/00-configure-apt/files"
 
 # --- Raspberry Pi OS repository (needed by indi-libcamera) ---
@@ -26,6 +26,8 @@ Pin-Priority: 500
 EOF
 
 apt-get update
+apt-get install -y --no-install-recommends pkg-config
+
 echo "== Check pinning"
 apt-cache policy libcamera-dev librpicam-app-dev libpisp1
 apt-get -s install --no-install-recommends libcamera-dev librpicam-app-dev \
