@@ -23,6 +23,8 @@ cp -r debian/$PKG $PKGDIR/debian
 cp -r cmake_modules $PKGDIR
 cp -r cmake_modules $PKGDIR/$PKG/
 
+bash ../set-version.sh "$PKG" "$PKGDIR/debian/changelog"
+
 # entering package build folder
 pushd $PKGDIR
 
@@ -58,7 +60,7 @@ ls *.deb > /dev/null 2>&1 || { echo "ERROR: $PKG produced no .deb"; exit 1; }
 # build asks for in its Build-Depends.
 for f in *.deb; do
     case "$f" in
-        *-dbgsym_*) ;;
+        *-dbgsym_*|*-dbg_*) ;;
         *) cp "$f" "$LOCALREPO"/ ;;
     esac
 done
