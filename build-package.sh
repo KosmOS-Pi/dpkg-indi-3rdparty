@@ -60,7 +60,7 @@ ls *.deb > /dev/null 2>&1 || { echo "ERROR: $PKG produced no .deb"; exit 1; }
 # build asks for in its Build-Depends.
 for f in *.deb; do
     case "$f" in
-        *-dbgsym_*) ;;
+        *-dbgsym_*|*-dbg_*) ;;
         *) cp "$f" "$LOCALREPO"/ ;;
     esac
 done
