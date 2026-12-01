@@ -8,7 +8,8 @@ set -e
 INDI_VERSION=$(tr -d '[:space:]' < "$SRC_DIR/indi-version")
 [ -n "$INDI_VERSION" ] || { echo "indi-version is empty"; exit 1; }
 export INDI_VERSION
-export REVISIONS="$SRC_DIR/revisions.tsv"
+export VERSIONS="$SRC_DIR/versions.tsv"
+export INDI_SRC="$SRC_DIR/indi-3rdparty"
 
 # PKGS="libfli indi-fli"   # test only: build just these packages
 
