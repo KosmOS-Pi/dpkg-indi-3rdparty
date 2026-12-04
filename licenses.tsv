@@ -1,0 +1,87 @@
+# package	class	label	sha256	verified-tag	note
+libaltaircam	closed-redistributable	CC-BY-3.0	ce48e24dac2d0403a92728ba68179568094d283da8fdb690f34dbf513d238682	-	debian/copyright CC-BY-3.0 (Touptek family); COPYING.LGPL in the dir contradicts it | files: libaltaircam/COPYING.LGPL; debian/copyright: yes; hdr: none
+libapogee	open	GPL,MPL	e2d9ce179474e30d1a0b9d235f4e6239554cd963d661788c82dc940cd264f302	-	LICENSE dice GPL, header MPL secondo te: copyright da riconciliare | files: libapogee/LICENSE; debian/copyright: yes; hdr: BSD=1
+libasi	closed-redistributable	MIT-like	ba320c19c2f316a60c7ebfc1a6ee3b66c2009099ab9190f0b382939a9a5e709e	v2.2.5	license.txt ZWO grants use/copy/distribute with notice; debian/copyright has GPL-3 only for CMakeLists | files: libasi/license.txt; debian/copyright: yes; hdr: none
+libastroasis	closed-redistributable	MIT-like	7fd58aba8b6b0c07b0b32c6b7a2c59dccaa38934c8e95754ec8992d02928ad60	v2.2.5	files: none; debian/copyright: yes; hdr: ARR=2
+libatik	closed-redistributable	vendor-BSD-like	2ef700763f42697b98baea5fe79cdc7b57780b0977629b907e91e00c225f1758	v2.2.5	files: none; debian/copyright: yes; hdr: none
+libbressercam	closed-redistributable	CC-BY-3.0	4db692025b47f2eb8b2f43da8b7c4478305bdbf46cd28eb48d64b7deb5805b70	-	idem Toupcam family | files: libbressercam/COPYING.LGPL; debian/copyright: yes; hdr: none
+libfishcamp	open	BSD-3-Clause	19261114147b40c26d20845d627a0d4b62d5f652235fe7eff60f706efc40a578	-	debian/copyright BSD; third clause not read; COPYING.LIB present too | files: libfishcamp/COPYING.LIB; debian/copyright: yes; hdr: BSD=3 ARR=3
+libfli	open	BSD-3-Clause	5f0dc9199ea4e445147f877cf189bab79de32e79eaae33520316546213f130a6	v2.2.5	files: libfli/LICENSE.BSD; debian/copyright: yes; hdr: BSD=40 ARR=41
+libinovasdk	closed-redistributable	vendor-BSD-like	84eae554a72a3fe7e553d80dd63978eefad5198b847353c2fec60c0e1ae72917	v2.2.5	binary redistribution without modification, no endorsement; check strip | files: libinovasdk/LICENSE.lib; debian/copyright: yes; hdr: none
+libmallincam	closed-redistributable	CC-BY-3.0	d6a332fd86c17f8b9890327b54db110aee025c6579536e849a74b4e934ece9da	-	idem Toupcam family | files: libmallincam/COPYING.LGPL; debian/copyright: yes; hdr: none
+libmeadecam	closed-redistributable	CC-BY-3.0	f7c0ccd78a43bc2b7e7646d77b6d02851df2d0472f17335378d48252d4d2b549	-	idem Toupcam family | files: libmeadecam/COPYING.LGPL; debian/copyright: yes; hdr: none
+libmicam	closed-redistributable	vendor-BSD-like	07bcad970b74747e07bd7827d355e60c77bb8ba5f57bde502e2fe2e49269997b	v2.2.5	binary redistribution without modification, no endorsement, no reverse engineering (*.bin, *.h); GPL-3 only for CMakeLists; check strip | files: libmicam/LICENSE; debian/copyright: yes; hdr: ARR=1
+libnncam	closed-redistributable	CC-BY-3.0	b9f37995ef9fb1be1f120f008499f189ccefb00ff25b65a035d3be626f2c53af	-	idem Toupcam family | files: libnncam/COPYING.LGPL; debian/copyright: yes; hdr: none
+libogmacam	closed-redistributable	CC-BY-3.0	df8da902728ad0aae65128372f622034e5d1ee8a5cacf7c3a4d877d9af81d282	-	idem Toupcam family | files: libogmacam/COPYING.LGPL; debian/copyright: yes; hdr: none
+libomegonprocam	closed-redistributable	CC-BY-3.0	0f13332db4ce9ec45329c0af9d86e49db003030136d4efcbedbee33cf4fc9906	-	idem Toupcam family | files: libomegonprocam/COPYING.LGPL; debian/copyright: yes; hdr: none
+libpigpiod	open	LGPL-2.1	e4e003a61fec00948ba5ed1a45bcb15ebb0a4dd1aec48a1cb37113702882cb2e	v2.2.5	files: libpigpiod/COPYING.LGPL; debian/copyright: yes; hdr: none
+libpktriggercord	open	LGPL-3	b87a1569353814461d96f4f5ef2e4b03ea36890ce365ce4c475dd760f10e8e64	v2.2.5	files: libpktriggercord/src/COPYING; debian/copyright: yes; hdr: GPL=21 LGPL=21
+libplayerone	closed-redistributable	vendor-permissive	7b1701b8a242762e57504610f07faa07ef91c3c82480a3dfbc4f83cbed4a63ef	v2.2.5	license.txt: use to develop products without restrictions; notice must be kept; grant of redistribution not explicit, to confirm | files: libplayerone/license.txt; debian/copyright: yes; hdr: ARR=2
+libqhy	closed-redistributable	CC-BY-3.0	e640dfa8ab2e63cf1b87801b748dfc7e007c0281946df2b3c5460daef2f151bc	v2.2.5	files: none; debian/copyright: yes; hdr: none
+libqsi	closed-redistributable	vendor-QSI	25e53e5608b48344f3eeff466613e32dfdd4f3b97e9d130993918dc12ed19ea1	v2.2.5	COPYING: compiled library may be distributed only for use with a QSI camera; source must NOT be redistributed without written permission; see notes | files: libqsi/COPYING; debian/copyright: yes; hdr: MIT=1 ARR=1
+libsbig	closed-redistributable	vendor-BSD-like,CC-BY-3.0	ba04519c6f1382e35359ecf9085a03181d40f6c5e78ed148fd7f7ab82bc733ac	v2.2.5	LICENSE.firmware (binary unmodified, no reverse engineering) stricter than debian/copyright CC-BY-3.0: apply the stricter; check strip | files: libsbig/LICENSE.firmware; debian/copyright: yes; hdr: none
+libstarshootg	closed-redistributable	CC-BY-3.0	4a2c30a0c52400b17745e24e0b5ba6849fc24f0a45fee15210b52fb702ec22b3	-	idem Toupcam family | files: libstarshootg/COPYING.LGPL; debian/copyright: yes; hdr: none
+libsvbony	closed-redistributable	vendor-unclear	90dd6940302b0808253ffb4bc6b6d31d23e3bca6236c83693e87860abbe73770	-	no redistribution grant, only "probably SVBONY property" | files: none; debian/copyright: yes; hdr: none
+libsvbonycam	closed-redistributable	CC-BY-3.0	572e9a9fc85f398c8a2e3a166ccbe03ec89d0b93e0a49914c8c036ec114f2070	-	idem Toupcam family | files: libsvbonycam/COPYING.LGPL; debian/copyright: yes; hdr: none
+libtoupcam	closed-redistributable	CC-BY-3.0	d9ed6f6b1497768a756a6ebafabe46896a064193f35c67b0fb397faf41d17ec9	-	idem Toupcam family | files: libtoupcam/COPYING.LGPL; debian/copyright: yes; hdr: none
+libtscam	closed-redistributable	CC-BY-3.0	9977ef440656ec5afad8441e0bb6286ae46389d7179152c40c7a04a2e71d026b	-	idem Toupcam family | files: libtscam/COPYING.LGPL; debian/copyright: yes; hdr: none
+indi-aagcloudwatcher-ng	open	GPL	57d9c456eccae884d46bfa4b9fbd9f262b25885fb64d1127ec37f7b2ac6b967c	-	header GPL | files: indi-aagcloudwatcher-ng/LICENSE.txt; debian/copyright: yes; hdr: GPL=7; readme: README.txt
+indi-ahp-xc	open	LGPL	931acd82b814f4f1bfff4b08915897530bfb24c10950e527779889349a8a3f3d	-	files: none; debian/copyright: yes; hdr: none
+indi-aok	open	LGPL	ef59b203f3244b22ed47b41d6b89df74b02226cb508a08ef2e185306e255da40	-	files: none; debian/copyright: yes; hdr: none
+indi-apogee	open	LGPL	e8f1db8c4889fa70aa707552ba71d5e203ad0f2e676ec7f5905a93cc4b7522da	-	COPYING.LIB, header LGPL; versione da leggere | files: indi-apogee/COPYING.LIB; debian/copyright: yes; hdr: LGPL=2 ARR=2
+indi-armadillo-platypus	open	LGPL	69cf4080fdf85770eb949c02d2a3e1009ad31d2e1070c1a1015758b739a50e41	-	files: none; debian/copyright: yes; hdr: none
+indi-asi	open	LGPL-2.0+	c87a8869406d806ae98cfcfdede17a56c2c9b9db31bfc145a69fa0ff9b92ff6b	-	SPDX LGPL-2.0-or-later | files: indi-asi/COPYING.LGPL; debian/copyright: yes; hdr: GPL=2 ARR=2 spdx=LGPL-2.0-or-later
+indi-asi-power	open	LGPL	3b5bdc53b747482cc0c288484b7d7f4151f6d008da43fc3abd9d1f10d78a8efb	-	COPYING.LGPL, header LGPL | files: indi-asi-power/COPYING.LGPL; debian/copyright: yes; hdr: LGPL=2
+indi-astarbox	open	GPL,LGPL,BSD	6927aa18463240148997952c8077cdcb66111a773adb0c4c0732a3349b966b05	-	header misti | files: indi-astarbox/COPYING.LGPL; debian/copyright: yes; hdr: GPL=2 LGPL=2 BSD=1 ARR=3
+indi-astroasis	open	LGPL	ae52b0e317da23efc9d4b2d06e8be8293e6fb6f955b81d6f1fdfda12d5bbd5f8	-	solo COPYING.LGPL, nessun header: versione e titolare da verificare | files: indi-astroasis/COPYING.LGPL; debian/copyright: yes; hdr: none
+indi-atik	open	LGPL	0954f898d3c902f71f1c0d7a408eb85480c5680786379632dcf849ff9101727f	-	solo COPYING.LGPL, nessun header | files: indi-atik/COPYING.LGPL; debian/copyright: yes; hdr: none
+indi-atik-efw	open	LGPL	49ba153427ba3a81d5d64326ac9d5431567a93e3d53ebea041b25f0792f0d206	-	files: none; debian/copyright: yes; hdr: none
+indi-avalon	open	LGPL	2ac1688727fe22e85f38ade09a73b66bfe668ad04bba8c6b850bfa69e3d5c4d9	-	files: none; debian/copyright: yes; hdr: none
+indi-avalonud	open	LGPL	11f0131857a7bb7630807171f139e79aae3f604b9e63f23eb3c96b023744dfbe	-	files: none; debian/copyright: yes; hdr: none
+indi-beefocus	open	LGPL	29aab7111da8138698741087cd96016d8dbf04c77da58f46cd9524585ddae297	-	header LGPL; firmware/LICENSE a parte, da leggere | files: indi-beefocus/firmware/LICENSE; debian/copyright: yes; hdr: LGPL=5 ARR=5
+indi-bno-imu	open	LGPL	a35ec48fc2b49718460eb6790e7124124e8299ae57b1990688d2a3ab3d1ae358	-	files: none; debian/copyright: yes; hdr: none
+indi-bresserexos2	open	GPL	e485380e4b116567157a6de6679fbd40995dfd64921573afd4eea6516bad38cc	-	header GPL | files: none; debian/copyright: yes; hdr: GPL=14
+indi-celestronaux	open	LGPL	5acac3aece4202f2902a7988795fad1f5e9e1e996cb22dfdb182850078274f92	-	files: none; debian/copyright: yes; hdr: none
+indi-celestron-origin	open	LGPL-2.1+	f0a949a6bb30d4b30b4e058d843f9d532f92287ac52f630d170c1480cdf2bb1d	-	files: none; debian/copyright: yes; hdr: none
+indi-dsi	open	LGPL	6966afb04af7b2c94f828b75624ac7659d14c35474fb10ac7eaa0133d339a398	-	files: none; debian/copyright: yes; hdr: none
+indi-duino	open	GPL,BSD	b6b5d180aef831b5b1440663fc9a5c0b4af2bfbae02e1ce707694e7ddca2c760	-	header misti | files: none; debian/copyright: yes; hdr: GPL=2 BSD=1 ARR=8
+indi-eqmod	open	GPL,LGPL	6c82b9440ffe9f1f03caaf2bb03635f41e307bc1ee4940c11e8ff8ad30625190	-	GPL=24 LGPL=6 nei header | files: indi-eqmod/COPYING; debian/copyright: yes; hdr: GPL=24 LGPL=6 ARR=11
+indi-ffmv	open	LGPL	0a9aba3d624b53cee35c6d5646e9a6d43edcdeefc9fa79d4b1e8f84950a4b977	-	files: none; debian/copyright: yes; hdr: none
+indi-fishcamp	open	LGPL	c7e41091045f63747a4d0f8caa8f837cb2df88b48d7e993c4e374ad99ffc02ca	-	files: none; debian/copyright: yes; hdr: none
+indi-fli	open	LGPL	5835cfa8dd8f7fbb831f7a6914c55352c721551050c5fe1dd0c4bf154f517ded	-	files: none; debian/copyright: yes; hdr: none
+indi-gige	open	LGPL	c391748ccaa2c7dd71a4c97e3f65b9795eeecc58866cffbef7abf4f9917c41c5	-	files: none; debian/copyright: yes; hdr: none
+indi-gphoto	open	LGPL	ea5f51fd84a6ea1cddaa499f8dd45713bf15cbfe13dfc9cb38b6b8d1f1a79194	-	COPYING.LIB, header GPL=LGPL | files: indi-gphoto/COPYING.LIB; debian/copyright: yes; hdr: GPL=2 LGPL=2 ARR=2
+indi-gpio	open	LGPL	0fe52b5cc463626c17ee6144a055ba6246bd1076ed9f4ffa2646d9b8a72ddb24	-	COPYING.LGPL, header LGPL | files: indi-gpio/COPYING.LGPL; debian/copyright: yes; hdr: LGPL=2
+indi-gpsd	open	LGPL	92e2adbd15e50f099789b6cab2a2ff179bc49877e8ef94d0e531e72caf428a80	-	header GPL=LGPL | files: none; debian/copyright: yes; hdr: GPL=2 LGPL=2 ARR=2
+indi-gpsnmea	open	LGPL	d82ef2a666f835fd6f555ea202b893ff708e1fa27c6a3cfe84f532325036b1f4	-	header GPL=LGPL | files: none; debian/copyright: yes; hdr: GPL=2 LGPL=2 ARR=2
+indi-inovaplx	open	LGPL	219b56bc12718fc52995efd9a07e1dc260f47f7c2c23414d27e16b62d57c0e67	-	solo COPYING.LIB, nessun header | files: indi-inovaplx/COPYING.LIB; debian/copyright: yes; hdr: none
+indi-libcamera	open	LGPL,BSD-2-Clause	ff5ef8ee9d22e244989b43177d7d16649e1b768065e246cf52b8da62d92657c3	-	COPYING.LGPL + LICENSE.BSD, SPDX BSD-2-Clause | files: indi-libcamera/COPYING.LGPL,indi-libcamera/LICENSE.BSD; debian/copyright: yes; hdr: spdx=BSD-2-Clause
+indi-limesdr	open	LGPL	638a7fdef7037b8eee977e157e19643f48487b45a66fff794b88c4d6eef53a5c	-	solo COPYING.LIB, nessun header | files: indi-limesdr/COPYING.LIB; debian/copyright: yes; hdr: none
+indi-maxdomeii	open	LGPL	ecdc79ac188c4b3bb89aac17ca9ccb219c352fd57f81da9275b8f88ffc583d3a	-	files: none; debian/copyright: yes; hdr: none
+indi-mgen	open	LGPL	63c5f4d807b0089f185f791b017768214ee7d343a42efc2a94b2a99110cd03c6	-	files: none; debian/copyright: yes; hdr: none
+indi-mi	open	LGPL	fc5b8a6afda54f802ca907467205e46b13a6a0c62b40438db05b4b5b9ac8f375	-	files: none; debian/copyright: yes; hdr: none
+indi-nexdome	open	LGPL	03de0a90a3df9de6abdf73b30e33074914b3b23b6079790609ff004a88b9f53f	-	header LGPL | files: none; debian/copyright: yes; hdr: LGPL=3 ARR=3
+indi-nightscape	open	LGPL	97d997dfb52c945f3bd2e6b6322804003e46eab3f7bfb221cd4e85f95ac6e926	-	solo COPYING.LIB, nessun header | files: indi-nightscape/COPYING.LIB; debian/copyright: yes; hdr: none
+indi-nut	open	LGPL	e716a999fdb08883bb7f4e93ab2a2d74621dd2242a1dd64de6661d99a458e538	-	header GPL=LGPL (testo LGPL che cita GPL) | files: none; debian/copyright: yes; hdr: GPL=2 LGPL=2 ARR=2
+indi-ocs	open	LGPL	a59e305122f447f1bf16cf113fb80e33c8e8dfeec7a6912b0e4789f25455738f	-	LICENSE.txt, header LGPL | files: indi-ocs/LICENSE.txt; debian/copyright: yes; hdr: LGPL=2 ARR=2; readme: README.txt
+indi-openogma	open	AGPL-3.0+	fad0eb16ab897945470556154131f1040095d696ceca6c8ede074716e587a8d3	-	SPDX AGPL-3.0-or-later: obblighi più forti della LGPL | files: indi-openogma/LICENSE.txt; debian/copyright: yes; hdr: GPL=1 spdx=AGPL-3.0-or-later; readme: README.md
+indi-orion-ssg3	open	LGPL	6eb7cc2892b0b2c34c257d4d27e1b0016b9f816bcf807af94b57f62324d057bf	-	LICENSE, header LGPL | files: indi-orion-ssg3/LICENSE; debian/copyright: yes; hdr: LGPL=2
+indi-playerone	open	LGPL	3319ee47cd9a719da4fa53e9d2c66f7c337f50a88b4b305d479cd49dd4eea370	-	COPYING.LGPL, header GPL=2 | files: indi-playerone/COPYING.LGPL; debian/copyright: yes; hdr: GPL=2 ARR=1
+indi-qhy	open	LGPL-2.1	8cb27a02f08d8aacb6549b78b0c8ffc6324039187f6ab0af2a0e8181d1061e74	v2.2.5	files: none; debian/copyright: yes; hdr: none
+indi-qsi	open	LGPL	65c49c76e7ed9bb1f820ac929169a458c8540c0416423fa2911b240fc1ebf78c	-	files: none; debian/copyright: yes; hdr: none
+indi-rolloffino	open	LGPL	ead9f35265f141e1be78b335ca7c406a0ae49bff8da90b3eeb620e8f89bbece4	-	files: none; debian/copyright: yes; hdr: ARR=2
+indi-rpi-gpio	open	LGPL	a043ddab84c3f95ebb666ec6a8a9334dd201442aa53e089dc21725346f22ab2b	-	COPYING.LGPL, header LGPL | files: indi-rpi-gpio/COPYING.LGPL; debian/copyright: yes; hdr: LGPL=2
+indi-rtklib	open	LGPL	49e1a3bd14f5c884f1ed5d565aa04aa13ee458407b71159605915690d16b1460	-	header GPL=LGPL | files: none; debian/copyright: yes; hdr: GPL=4 LGPL=4 ARR=4
+indi-sbig	open	LGPL	33e99a735c8b86074904c5be1d0dd2df06a560a0a63b94b22eb138f6a7dfee17	-	COPYING.LIB, header GPL=LGPL | files: indi-sbig/COPYING.LIB; debian/copyright: yes; hdr: GPL=2 LGPL=2
+indi-scopelink	open	GPL	9b7fa4f6def601f976af89bfed59c672e490c4b4b899dd5ed3caf585ce2eb46d	-	header GPL | files: none; debian/copyright: yes; hdr: GPL=30; readme: README.md
+indi-shelyak	open	LGPL	f6a836097dea1ed427f017b71704a10f754b3d7a80ee85826e96dd9eaf39f82f	-	header GPL=LGPL | files: none; debian/copyright: yes; hdr: GPL=4 LGPL=4 ARR=4
+indi-starbook	open	LGPL	5cf30d2c160280d42c833884009e2d38358bf63bec759bce951283b302307b4a	-	solo COPYING.LGPL, nessun header | files: indi-starbook/COPYING.LGPL; debian/copyright: yes; hdr: none
+indi-starbook-ten	open	GPL,LGPL	0bce4e26414313960403ce59bc6d1c925040114cd217f716d0cab95a17c6e537	-	COPYING + COPYING.LESSER | files: indi-starbook-ten/COPYING,indi-starbook-ten/COPYING.LESSER; debian/copyright: yes; hdr: LGPL=2 ARR=3
+indi-svbony	open	LGPL	0be5cbc016114dcd55a9506fc7b2603c3623f2d4dabaab26671b785d47ce83cf	-	files: none; debian/copyright: yes; hdr: none
+indi-sx	open	LGPL,GPL,MIT	2859e1313f4dfdca0be807b1b4a673d62c1e939df5398e3cfe98b6b6d56b4106	-	COPYING.LIB, header GPL=7 MIT=2 | files: indi-sx/COPYING.LIB; debian/copyright: yes; hdr: GPL=7 MIT=2 ARR=12
+indi-talon6	open	LGPL	16b86a3924ee257c4176c1b77b761957f115be6f8910b3c9ccee2ae6cca4aad2	-	header LGPL | files: none; debian/copyright: yes; hdr: LGPL=2 ARR=2
+indi-ticfocuser-ng	open	GPL,LGPL-2.1+,MIT,BSD	968913f3fd69c801096496c45703d26a550e1e95a02e8057bbcc962c6e84d616	-	bundle di terzi (pololu-tic, libusbp, libyaml, tinyxml2): copyright da verificare | files: indi-ticfocuser-ng/LICENSE,indi-ticfocuser-ng/connection/ticlib/LICENSE.txt,indi-ticfocuser-ng/libusbp/LICENSE.txt,indi-ticfocuser-ng/pololu-tic-software/LICENSE.txt,indi-ticfocuser-ng/pololu-tic-software/LICENSE_GPLv3.txt,indi-ticfocuser-ng/pololu-tic-software/LICENSE_libyaml.txt,indi-ticfocuser-ng/pololu-tic-software/LICENSE_tinyxml2.txt,indi-ticfocuser-ng/pololu-tic-software/nix/license_builder.rb; debian/copyright: yes; hdr: GPL=18 MIT=8 BSD=1 spdx=LGPL-2.1-or-later
+indi-toupbase	open	LGPL	b6af6865e43410d1c885777bf25dc4d31c7e739947a2802835628bf0aec651ab	-	solo COPYING.LGPL, nessun header | files: indi-toupbase/COPYING.LGPL; debian/copyright: yes; hdr: none
+indi-weather-mqtt	open	LGPL	1163ee58c97aed7c0d48893f77ec286ea0458329553117ba8002f17702c3e542	-	header LGPL | files: none; debian/copyright: yes; hdr: LGPL=2
+indi-webcam	open	LGPL	db77ea135cc2896e64367251524c4e88c921d90d5945c30d36d97d6df8df0c2a	-	files: none; debian/copyright: yes; hdr: none
+indi-weewx-json	open	LGPL	892ff5ea40e16801fab5642fd967ba10bc50a6d424676428f78528afbda77f10	-	header GPL=LGPL | files: none; debian/copyright: yes; hdr: GPL=2 LGPL=2 ARR=2
