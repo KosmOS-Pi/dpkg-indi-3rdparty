@@ -1,8 +1,9 @@
 Source: indi-3rdparty-all
 Section: metapackages
 Priority: Optional
-Maintainer: Matteo Piscitelli <matteo@matteopiscitelli.it>
-Standards-Version: 4.6.2
+Maintainer: KosmOS Packaging Team <packages@kosmos-pi.org>
+Uploaders: Matteo Piscitelli <matteo@kosmos-pi.org>
+Standards-Version: 4.7.0
 Build-Depends: debhelper-compat (= 13)
 
 Package: indi-3rdparty-all

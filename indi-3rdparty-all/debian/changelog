@@ -1,29 +1,13 @@
+indi-3rdparty-all (2.2.5+kosmos-2~deb13) trixie; urgency=medium
+
+  * Update maintainer.
+
+ -- Matteo Piscitelli <matteo@kosmos-pi.org>  Wed, 09 Dec 2026 18:24:58 +0100
+
 indi-3rdparty-all (2.2.5+kosmos-1~deb13) trixie; urgency=medium
 
   * Update to INDI 3rd party drivers v2.2.5.
 
- -- Matteo Piscitelli <matteo@matteopiscitelli.it>  Fri, 27 Nov 2026 00:47:50 +0100
+ -- Matteo Piscitelli <matteo@kosmos-pi.org>  Fri, 27 Nov 2026 00:47:50 +0100
 
-indi-3rdparty-all (2.1.7.1-2) bookworm; urgency=medium
 
-  * Include indi-bnu-imu driver.
-
- -- Matteo Piscitelli <matteo@matteopiscitelli.it>  Wed, 24 Dec 2025 00:22:43 +0000
-
-indi-3rdparty-all (2.1.7.1) bookworm; urgency=medium
-
-  * Update to INDI 3rd party drivers v2.1.7.1. 
-
- -- Matteo Piscitelli <matteo@matteopiscitelli.it>  Thu, 04 Dec 2025 11:06:00 +0000
-
-indi-3rdparty-all (2.1.6.2) bookworm; urgency=low
-
-  * Update to INDI 3rd party drivers v2.1.6.2.
-
- -- Matteo Piscitelli <matteo@matteopiscitelli.it>  Sat, 18 Oct 2025 23:25:55 +0000
-
-indi-3rdparty-all (1.0) bookworm; urgency=medium
-
-  * Version 1.0
-
- -- Matteo Piscitelli <matteo@matteopiscitelli.it>  Mon, 25 Aug 2025 12:12:32 +0000
