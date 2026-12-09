@@ -16,7 +16,7 @@ pkg=$1; chlog=$2; mode=${3:-driver}
 : "${INDI_VERSION:?INDI_VERSION is not set}"
 : "${VERSIONS:?VERSIONS is not set}"
 : "${INDI_SRC:?INDI_SRC is not set}"
-MAINT=${KOSMOS_MAINTAINER:-Matteo Piscitelli <matteo@matteopiscitelli.it>}
+MAINT=${KOSMOS_MAINTAINER:-KosmOS Packaging Team <packages@kosmos-pi.org>}
 indi=${INDI_VERSION#v}
 [ -f "$chlog" ] || die "$chlog not found"
 [ -f "$VERSIONS" ] || die "$VERSIONS not found"
