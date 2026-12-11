@@ -5,7 +5,7 @@ libasi	1.410	0	1	MANUAL. Choose chngelog: ASI Camera version + '0'
 libastroasis	1.2.1	0	1	MANUAL: choose filter wheel from cmake
 libatik	2.2.22	0	1	MANUAL: choose "ATIK_VERSION"
 libbressercam	60.32226.20260808	0	1	cmake (changelog: 60.32226.20260808)
-libfishcamp	1.1	0	1	keep: cmake 1.2, changelog: 1.2. Changelog seems inconsistent.
+libfishcamp	1.2	0	1	keep: cmake 1.2, changelog: 1.2. Changelog seems inconsistent.
 libfli	2.1.4	0	1	cmake (changelog: 2.1)
 libinovasdk	1.3.6	0	1	cmake (changelog: 1.3.6)
 libmallincam	60.32226.20260808	0	1	cmake (changelog: 60.32226.20260808)
