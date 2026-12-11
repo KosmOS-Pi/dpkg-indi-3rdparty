@@ -3,6 +3,44 @@
 # exit on error
 set -e
 
+# -------------------------- set maintainer --------------------------------------
+# Replace the maintainer in the Source stanza of a debian/control file.
+# The original maintainer is kept in XSBC-Original-Maintainer, the original
+# Uploaders are dropped. Uploaders is written only if KOSMOS_UPLOADERS is set.
+# Idempotent: a control that already has XSBC-Original-Maintainer is left as is.
+KOSMOS_MAINTAINER='KosmOS Packaging Team <packages@kosmos-pi.org>'
+
+set_maintainer() {   # <control file>
+	local control=$1
+	[ -f "$control" ] || { echo "ERROR: $control not found" >&2; return 1; }
+	if grep -qi '^XSBC-Original-Maintainer:' "$control"; then
+		return 0
+	fi
+	awk -v maint="$KOSMOS_MAINTAINER" -v upl="${KOSMOS_UPLOADERS:-}" '
+		stanza == 0 {
+			if ($0 ~ /^[ \t]*$/) { if (seen) stanza = 1; print; next }
+			if (skip && $0 ~ /^[ \t]/) next      # continuation of a dropped field
+			skip = 0
+			if ($0 !~ /^#/) seen = 1
+			low = tolower($0)
+			if (low ~ /^maintainer:/) {
+				orig = $0; sub(/^[^:]*:[ \t]*/, "", orig)
+				print "Maintainer: " maint
+				print "XSBC-Original-Maintainer: " orig
+				if (upl != "") print "Uploaders: " upl
+				found = 1; skip = 1; next
+			}
+			if (low ~ /^uploaders:/) { skip = 1; next }
+		}
+		{ print }
+		END { if (!found) exit 2 }
+	' "$control" > "$control.tmp" \
+		|| { rm -f "$control.tmp"; echo "ERROR: no Maintainer field in $control" >&2; return 1; }
+	mv "$control.tmp" "$control"
+}
+# ------------------------------------------------------------------------------
+
+
 PKG=$1
 : "${OUT_DIR:?OUT_DIR is not set}"
 LOCALREPO="${LOCALREPO:-/tmp/localrepo}"
@@ -24,6 +62,8 @@ cp -r cmake_modules $PKGDIR
 cp -r cmake_modules $PKGDIR/$PKG/
 
 bash ../set-version.sh "$PKG" "$PKGDIR/debian/changelog"
+
+set_maintainer "$PKGDIR/debian/control"
 
 # entering package build folder
 pushd $PKGDIR
